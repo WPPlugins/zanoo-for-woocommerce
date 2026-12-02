@@ -1,0 +1,38 @@
+/* Zanoo for WooCommerce: WhatsApp chat button. */
+.zanoo-chat {
+	position: fixed;
+	bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+	z-index: 99999;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-width: 56px;
+	height: 56px;
+	padding: 0 14px;
+	border-radius: 999px;
+	background: var(--zanoo-chat-bg, #25d366);
+	color: #fff;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1;
+	text-decoration: none;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.zanoo-chat--right { right: 16px; }
+.zanoo-chat--left { left: 16px; }
+.zanoo-chat:hover,
+.zanoo-chat:focus { color: #fff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22); }
+.zanoo-chat:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px var(--zanoo-chat-bg, #25d366); }
+.zanoo-chat__icon { flex: none; }
+.zanoo-chat__label { white-space: nowrap; padding-right: 4px; }
+@media (max-width: 749px) {
+	.zanoo-chat--hide-mobile { display: none; }
+	.zanoo-chat--labelled .zanoo-chat__label { max-width: 40vw; overflow: hidden; text-overflow: ellipsis; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.zanoo-chat { transition: none; }
+	.zanoo-chat:hover, .zanoo-chat:focus { transform: none; }
+}
+@media print { .zanoo-chat { display: none; } }

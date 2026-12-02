@@ -1,0 +1,87 @@
+/* Zanoo for WooCommerce: settings page. Uses WordPress admin colours and type. */
+.zanoo-admin { max-width: 880px; }
+.zanoo-admin__title { margin-bottom: 4px; }
+.zanoo-admin__lead { margin: 0 0 16px; font-size: 14px; color: #50575e; }
+.zanoo-card {
+	margin: 0 0 16px;
+	padding: 20px 24px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+}
+.zanoo-card h2 { margin: 0 0 8px; font-size: 1.25em; }
+.zanoo-card > p { max-width: 680px; }
+.zanoo-card--status { border-left: 4px solid #2271b1; }
+.zanoo-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 8px;
+	padding: 2px 10px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: #3c434a;
+	font-size: 12px;
+	font-weight: 600;
+}
+.zanoo-pill--ok { background: #edfaef; color: #00450c; }
+.zanoo-pill--wait { background: #fcf9e8; color: #614200; }
+.zanoo-meta { color: #646970; font-size: 12px; }
+.zanoo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+.zanoo-inline-form { display: inline; margin: 0; }
+.zanoo-steps { margin: 8px 0 16px 20px; }
+.zanoo-steps li { margin-bottom: 6px; }
+.zanoo-checks { margin: 0 0 8px; }
+.zanoo-checks li { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px; }
+.zanoo-checks__icon {
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	font-weight: 700;
+	font-size: 12px;
+}
+.zanoo-checks .is-ok .zanoo-checks__icon { background: #edfaef; color: #00450c; }
+.zanoo-checks .is-bad .zanoo-checks__icon { background: #fcf0f1; color: #8a2424; }
+.zanoo-help { margin: 4px 0 0; color: #646970; font-size: 13px; }
+.zanoo-field { margin: 14px 0; }
+.zanoo-field > label { display: block; margin-bottom: 4px; font-weight: 600; }
+.zanoo-field--check > label { display: inline; font-weight: 400; }
+.zanoo-field--check .zanoo-help { margin-left: 28px; }
+.zanoo-field input[type="color"] { width: 64px; height: 36px; padding: 2px; }
+.zanoo-more { margin: 12px 0; }
+.zanoo-more summary { cursor: pointer; font-weight: 600; color: #2271b1; }
+.zanoo-sources { margin: 0; }
+.zanoo-sources li { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #f0f0f1; }
+.zanoo-sources .zanoo-field { margin: 10px 0; }
+.zanoo-sources .zanoo-pill { margin: 0; }
+.zanoo-preview { margin-top: 12px; padding: 12px 14px; border: 1px dashed #c3c4c7; border-radius: 6px; background: #f6f7f7; }
+.zanoo-preview__label { display: block; margin-bottom: 6px; color: #646970; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.zanoo-preview__page { position: relative; height: 96px; border-radius: 6px; background: #fff; }
+.zanoo-preview__button {
+	position: absolute;
+	bottom: 12px;
+	right: 12px;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 44px;
+	min-width: 44px;
+	padding: 0 12px;
+	border-radius: 999px;
+	color: #fff;
+	font-weight: 600;
+	box-sizing: border-box;
+	justify-content: center;
+}
+.zanoo-preview__page[data-position="left"] .zanoo-preview__button { right: auto; left: 12px; }
+.zanoo-preview__icon { font-size: 20px; line-height: 1; }
+@media (max-width: 600px) {
+	.zanoo-card { padding: 16px; }
+	.zanoo-actions .button { width: 100%; text-align: center; }
+	.zanoo-inline-form { display: block; width: 100%; }
+	.zanoo-field .regular-text { width: 100%; }
+}
